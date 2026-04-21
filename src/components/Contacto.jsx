@@ -140,10 +140,9 @@ export default function Contacto() {
 
             <motion.button
               type="submit"
-              whileHover={{ y: -2, boxShadow: '0 8px 24px rgba(61,143,214,.35)' }}
               whileTap={{ scale: 0.98 }}
-              className={`w-full font-semibold py-4 rounded-full transition-all duration-300 text-white ${
-                sent ? 'bg-emerald-600' : 'bg-[#3d8fd6] hover:bg-[#2563a8]'
+              className={`w-full font-medium text-sm py-3.5 rounded-full transition-colors duration-200 text-white tracking-tight ${
+                sent ? 'bg-emerald-600' : 'bg-[#3d8fd6] hover:bg-[#2d7fc6]'
               }`}
             >
               {sent ? '✓ ¡Mensaje enviado! Dios te bendiga.' : 'Enviar Mensaje'}

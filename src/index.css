@@ -2,15 +2,10 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Inter:wght@300;400;500;600;700&display=swap');
 
-:root {
-  --gold: #c9a84c;
-  --gold-light: #e8c97a;
-  --gold-dark: #a07830;
-  --navy: #0f1a2e;
-  --navy-mid: #1a2d4a;
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
 }
-
-html { scroll-behavior: smooth; }
 
 body {
   font-family: 'Inter', sans-serif;
@@ -19,6 +14,9 @@ body {
   color: #1c1916;
   background: #fff;
   -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  letter-spacing: -0.01em;
 }
 
 #root {
@@ -29,4 +27,47 @@ body {
   min-height: 100vh;
 }
 
-h1, h2, h3, h4 { font-family: 'Playfair Display', serif; line-height: 1.2; }
+h1, h2, h3, h4 {
+  font-family: 'Playfair Display', serif;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+/* Apple-style focus ring */
+:focus-visible {
+  outline: 2px solid #3d8fd6;
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+/* Consistent CTA utility — used via className, kept here for reference */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #3d8fd6;
+  color: #fff;
+  font-weight: 500;
+  font-size: 0.875rem;
+  padding: 10px 24px;
+  border-radius: 9999px;
+  transition: background 0.2s;
+  letter-spacing: -0.01em;
+}
+.btn-primary:hover { background: #2d7fc6; }
+
+.btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.2);
+  color: #fff;
+  font-weight: 500;
+  font-size: 0.875rem;
+  padding: 10px 24px;
+  border-radius: 9999px;
+  transition: background 0.2s, border-color 0.2s;
+  letter-spacing: -0.01em;
+}
+.btn-ghost:hover { background: rgba(255,255,255,0.16); border-color: rgba(255,255,255,0.35); }

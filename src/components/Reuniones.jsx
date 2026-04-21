@@ -54,7 +54,7 @@ export default function Reuniones() {
               viewport={{ once: true }}
               transition={{ delay: i * 0.12, duration: 0.6 }}
               whileHover={{ y: -8, transition: { duration: 0.25 } }}
-              className={`bg-white rounded-2xl overflow-hidden shadow-md border border-blue-50 ${m.featured ? 'ring-2 ring-[#3d8fd6]/30' : ''}`}
+              className={`bg-white rounded-2xl overflow-hidden shadow-sm border ${m.featured ? 'border-[#3d8fd6]/25 shadow-[0_0_0_1px_rgba(61,143,214,0.12)]' : 'border-slate-100'}`}
             >
               <div className="relative aspect-video overflow-hidden">
                 <img
@@ -102,7 +102,7 @@ export default function Reuniones() {
             href="https://maps.google.com"
             target="_blank"
             rel="noopener noreferrer"
-            className="border-2 border-white/30 hover:bg-[#3d8fd6] hover:border-[#3d8fd6] text-white font-semibold text-sm px-6 py-3 rounded-full transition-all duration-200 whitespace-nowrap"
+            className="inline-flex items-center gap-2 border border-white/25 hover:bg-[#3d8fd6] hover:border-[#3d8fd6] text-white font-medium text-[13px] px-5 py-2.5 rounded-full transition-colors duration-200 whitespace-nowrap tracking-tight"
           >
             Ver en Mapa
           </a>
