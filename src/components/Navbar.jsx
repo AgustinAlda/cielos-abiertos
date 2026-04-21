@@ -6,7 +6,8 @@ const links = [
   { href: '#quienes-somos', label: 'Quiénes Somos' },
   { href: '#reuniones', label: 'Reuniones' },
   { href: '#racimos', label: 'Racimos' },
-  { href: '#multimedia', label: 'Vivir la Presencia' },
+  { href: '#multimedia', label: 'Multimedia' },
+  { href: '#radio', label: '● Radio' },
 ]
 
 export default function Navbar() {

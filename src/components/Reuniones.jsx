@@ -31,8 +31,8 @@ const meetings = [
 
 export default function Reuniones() {
   return (
-    <section id="reuniones" className="py-24 bg-[#f0f7ff]">
-      <div className="max-w-6xl mx-auto px-6">
+    <section id="reuniones" className="py-16 md:py-24 bg-[#f0f7ff]">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -45,7 +45,7 @@ export default function Reuniones() {
           <p className="text-gray-500 leading-relaxed">Cada semana nos reunimos para adorar, aprender y crecer juntos. Hay un lugar para ti.</p>
         </motion.div>
 
-        <div className="grid md:grid-cols-3 gap-6 mb-10">
+        <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-4 md:gap-6 mb-8 md:mb-10">
           {meetings.map((m, i) => (
             <motion.div
               key={m.title}

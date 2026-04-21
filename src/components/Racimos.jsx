@@ -122,7 +122,7 @@ export default function Racimos() {
           <p className="text-gray-400 text-sm">Momentos reales de vida compartida en nuestros Racimos.</p>
         </motion.div>
 
-        <div className="grid grid-cols-3 auto-rows-[200px] gap-3">
+        <div className="grid grid-cols-2 md:grid-cols-3 auto-rows-[160px] md:auto-rows-[200px] gap-2 md:gap-3">
           {racimoPhotos.map((p, i) => (
             <motion.div
               key={i}

@@ -2,7 +2,7 @@ import { motion } from 'framer-motion'
 
 export default function VerseBanner() {
   return (
-    <section className="bg-[#071a36] py-20 relative overflow-hidden">
+    <section className="bg-[#071a36] py-14 md:py-20 relative overflow-hidden">
       {/* Decorative circles */}
       <div className="absolute -top-24 -left-24 w-64 h-64 rounded-full bg-[#1a4480]/30 blur-3xl" />
       <div className="absolute -bottom-24 -right-24 w-64 h-64 rounded-full bg-[#3d8fd6]/20 blur-3xl" />

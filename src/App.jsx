@@ -6,6 +6,7 @@ import VerseBanner from './components/VerseBanner'
 import Reuniones from './components/Reuniones'
 import Racimos from './components/Racimos'
 import Multimedia from './components/Multimedia'
+import Radio from './components/Radio'
 import Contacto from './components/Contacto'
 import Footer from './components/Footer'
 
@@ -19,6 +20,7 @@ export default function App() {
       <Reuniones />
       <Racimos />
       <Multimedia />
+      <Radio />
       <Contacto />
       <Footer />
     </div>

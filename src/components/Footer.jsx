@@ -1,9 +1,9 @@
 export default function Footer() {
   return (
-    <footer className="bg-[#071a36] text-white/60 pt-16 pb-0">
-      <div className="max-w-6xl mx-auto px-6">
-        <div className="grid md:grid-cols-4 gap-10 pb-12 border-b border-white/10">
-          <div className="md:col-span-2">
+    <footer className="bg-[#071a36] text-white/60 pt-12 md:pt-16 pb-0">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-10 pb-10 md:pb-12 border-b border-white/10">
+          <div className="col-span-2 md:col-span-2">
             <a href="#inicio" className="flex items-center gap-3 text-white font-bold text-xl mb-4" style={{ fontFamily: 'Playfair Display, serif' }}>
               <span className="text-[#6bb8f0] text-2xl">✦</span>
               Cielos Abiertos
@@ -21,6 +21,7 @@ export default function Footer() {
                 ['#reuniones', 'Reuniones'],
                 ['#racimos', 'Racimos'],
                 ['#multimedia', 'Vivir la Presencia'],
+                ['#radio', 'Nuestra Radio'],
               ].map(([href, label]) => (
                 <li key={href}>
                   <a href={href} className="hover:text-[#6bb8f0] transition-colors">{label}</a>

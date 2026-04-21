@@ -21,13 +21,13 @@ export default function Contacto() {
   }
 
   return (
-    <section id="contacto" className="py-24 bg-white">
-      <div className="max-w-6xl mx-auto px-6">
+    <section id="contacto" className="py-16 md:py-24 bg-white">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="text-center max-w-xl mx-auto mb-16"
+          className="text-center max-w-xl mx-auto mb-10 md:mb-16"
         >
           <p className="text-[#2563a8] text-xs font-bold uppercase tracking-[0.18em] mb-3">Estamos Aquí</p>
           <h2 className="text-4xl md:text-5xl text-[#071a36] mb-4">Contáctanos</h2>
@@ -81,7 +81,7 @@ export default function Contacto() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             onSubmit={handleSubmit(onSubmit)}
-            className="bg-white rounded-2xl shadow-2xl border border-blue-50 p-10 space-y-5"
+            className="bg-white rounded-2xl shadow-2xl border border-blue-50 p-6 sm:p-10 space-y-5"
           >
             <div className="grid sm:grid-cols-2 gap-5">
               <div>
